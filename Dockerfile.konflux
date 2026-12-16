@@ -11,6 +11,9 @@ USER root
 
 RUN echo "Installing Runtime Dependencies" && \
     dnf install -y skopeo gcc gcc-c++ python3.12-devel redhat-rpm-config make cmake ninja-build && dnf clean all && \
+    echo "Removing Node.js/npm inherited from the base image (not used by this image)" && \
+    rpm -qa 'nodejs*' 'npm*' | xargs -r rpm -e && \
+    rm -rf /usr/lib/node_modules && \
     if [ "$(uname -m)" = "ppc64le" ]; then \
         pip install --no-cache-dir --no-deps vendor/google_crc32c-1.7.1.tar.gz vendor/pyyaml-6.0.2.tar.gz; \
     fi && \
