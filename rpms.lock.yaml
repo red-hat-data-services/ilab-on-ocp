@@ -25,20 +25,20 @@ arches:
     name: containers-common
     evr: 5:5.8-2.el9
     sourcerpm: containers-common-5.8-2.el9.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/aarch64/appstream/os/Packages/c/criu-3.19-6.el9.aarch64.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/aarch64/appstream/os/Packages/c/criu-3.19-7.el9_9.aarch64.rpm
     repoid: ubi-9-for-aarch64-appstream-rpms
-    size: 571462
-    checksum: sha256:138879d95a74da030f2ffeb0b67b96cfd2c22e299c334a3d78023c6472465e5f
+    size: 566639
+    checksum: sha256:f1c345c11e9ae54c1072bfb324a7a26bd1a1ce0ec46828c6e14845a038b4c54d
     name: criu
-    evr: 3.19-6.el9
-    sourcerpm: criu-3.19-6.el9.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/aarch64/appstream/os/Packages/c/criu-libs-3.19-6.el9.aarch64.rpm
+    evr: 3.19-7.el9_9
+    sourcerpm: criu-3.19-7.el9_9.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/aarch64/appstream/os/Packages/c/criu-libs-3.19-7.el9_9.aarch64.rpm
     repoid: ubi-9-for-aarch64-appstream-rpms
-    size: 36803
-    checksum: sha256:681df273d9eb466a20e7b24f019805104245eb52f5922128de619f797e662c41
+    size: 36692
+    checksum: sha256:20063366ae192bb8d0eb62d31a70dd9bbf381a55b13ae903a3e1eed0d3e97d83
     name: criu-libs
-    evr: 3.19-6.el9
-    sourcerpm: criu-3.19-6.el9.src.rpm
+    evr: 3.19-7.el9_9
+    sourcerpm: criu-3.19-7.el9_9.src.rpm
   - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/aarch64/appstream/os/Packages/c/crun-1.29.1-1.el9.aarch64.rpm
     repoid: ubi-9-for-aarch64-appstream-rpms
     size: 258471
@@ -192,12 +192,12 @@ arches:
     checksum: sha256:4c6fb57050aebbf96e4bad3e592f6a7b1fef70e431631b5972d3c4457608282d
     name: containers-common
     evr: 5:5.8-2.el9
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/aarch64/appstream/source/SRPMS/Packages/c/criu-3.19-6.el9.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/aarch64/appstream/source/SRPMS/Packages/c/criu-3.19-7.el9_9.src.rpm
     repoid: ubi-9-for-aarch64-appstream-source-rpms
-    size: 1412681
-    checksum: sha256:6975494e57e240bc6bb5829bd6decfe4c5b4d9485351d6d3f7c71c9534ac8206
+    size: 1417892
+    checksum: sha256:d6d3682e620f9acd407b1204a863349e26a1d29c1f7219fc985e0b1f2d208f1a
     name: criu
-    evr: 3.19-6.el9
+    evr: 3.19-7.el9_9
   - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/aarch64/appstream/source/SRPMS/Packages/c/crun-1.29.1-1.el9.src.rpm
     repoid: ubi-9-for-aarch64-appstream-source-rpms
     size: 905194
@@ -324,20 +324,20 @@ arches:
     name: containers-common
     evr: 5:5.8-2.el9
     sourcerpm: containers-common-5.8-2.el9.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/ppc64le/appstream/os/Packages/c/criu-3.19-6.el9.ppc64le.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/ppc64le/appstream/os/Packages/c/criu-3.19-7.el9_9.ppc64le.rpm
     repoid: ubi-9-for-ppc64le-appstream-rpms
-    size: 616974
-    checksum: sha256:7730a8a9fe707aa38b9bf1192a8fd752d7997743588506490d4d5b12c0157c7d
+    size: 618165
+    checksum: sha256:868a814f28d2f43730e67dd09acb45452f0315c541bbb0fde0c1e53457dece3c
     name: criu
-    evr: 3.19-6.el9
-    sourcerpm: criu-3.19-6.el9.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/ppc64le/appstream/os/Packages/c/criu-libs-3.19-6.el9.ppc64le.rpm
+    evr: 3.19-7.el9_9
+    sourcerpm: criu-3.19-7.el9_9.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/ppc64le/appstream/os/Packages/c/criu-libs-3.19-7.el9_9.ppc64le.rpm
     repoid: ubi-9-for-ppc64le-appstream-rpms
-    size: 39206
-    checksum: sha256:d2d0c8f6c842e8b4ef38bbadecc47b990e5f211e95225bc63aeac7aeaa8cf487
+    size: 39297
+    checksum: sha256:9212771c3b771471ac9c7514bdd1f00b1719cf9b212af6ada473c1f39be1d630
     name: criu-libs
-    evr: 3.19-6.el9
-    sourcerpm: criu-3.19-6.el9.src.rpm
+    evr: 3.19-7.el9_9
+    sourcerpm: criu-3.19-7.el9_9.src.rpm
   - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/ppc64le/appstream/os/Packages/c/crun-1.29.1-1.el9.ppc64le.rpm
     repoid: ubi-9-for-ppc64le-appstream-rpms
     size: 300452
@@ -491,12 +491,12 @@ arches:
     checksum: sha256:4c6fb57050aebbf96e4bad3e592f6a7b1fef70e431631b5972d3c4457608282d
     name: containers-common
     evr: 5:5.8-2.el9
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/ppc64le/appstream/source/SRPMS/Packages/c/criu-3.19-6.el9.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/ppc64le/appstream/source/SRPMS/Packages/c/criu-3.19-7.el9_9.src.rpm
     repoid: ubi-9-for-ppc64le-appstream-source-rpms
-    size: 1412681
-    checksum: sha256:6975494e57e240bc6bb5829bd6decfe4c5b4d9485351d6d3f7c71c9534ac8206
+    size: 1417892
+    checksum: sha256:d6d3682e620f9acd407b1204a863349e26a1d29c1f7219fc985e0b1f2d208f1a
     name: criu
-    evr: 3.19-6.el9
+    evr: 3.19-7.el9_9
   - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/ppc64le/appstream/source/SRPMS/Packages/c/crun-1.29.1-1.el9.src.rpm
     repoid: ubi-9-for-ppc64le-appstream-source-rpms
     size: 905194
@@ -623,20 +623,20 @@ arches:
     name: containers-common
     evr: 5:5.8-2.el9
     sourcerpm: containers-common-5.8-2.el9.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/x86_64/appstream/os/Packages/c/criu-3.19-6.el9.x86_64.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/x86_64/appstream/os/Packages/c/criu-3.19-7.el9_9.x86_64.rpm
     repoid: ubi-9-for-x86_64-appstream-rpms
-    size: 581615
-    checksum: sha256:ab52daaa42441eba8b89ee7e708329d27ea88a6c62741a94fd7fe448062e79c4
+    size: 583649
+    checksum: sha256:2e4269fb4ceb1fc8ab1aac8104feb78fb29a3348fbd0ba382a9ee76d03dd64ec
     name: criu
-    evr: 3.19-6.el9
-    sourcerpm: criu-3.19-6.el9.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/x86_64/appstream/os/Packages/c/criu-libs-3.19-6.el9.x86_64.rpm
+    evr: 3.19-7.el9_9
+    sourcerpm: criu-3.19-7.el9_9.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/x86_64/appstream/os/Packages/c/criu-libs-3.19-7.el9_9.x86_64.rpm
     repoid: ubi-9-for-x86_64-appstream-rpms
-    size: 37423
-    checksum: sha256:9c22eadcc75b10f36ca2a9984ba2c7ab7fcdfe61c7eff5bc37f183eb378e2a03
+    size: 37565
+    checksum: sha256:854e09bb070e01154d4cb338186e3a61bb788cc5100fc908a306a5d71b6372f2
     name: criu-libs
-    evr: 3.19-6.el9
-    sourcerpm: criu-3.19-6.el9.src.rpm
+    evr: 3.19-7.el9_9
+    sourcerpm: criu-3.19-7.el9_9.src.rpm
   - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/x86_64/appstream/os/Packages/c/crun-1.29.1-1.el9.x86_64.rpm
     repoid: ubi-9-for-x86_64-appstream-rpms
     size: 276031
@@ -790,12 +790,12 @@ arches:
     checksum: sha256:4c6fb57050aebbf96e4bad3e592f6a7b1fef70e431631b5972d3c4457608282d
     name: containers-common
     evr: 5:5.8-2.el9
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/x86_64/appstream/source/SRPMS/Packages/c/criu-3.19-6.el9.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/x86_64/appstream/source/SRPMS/Packages/c/criu-3.19-7.el9_9.src.rpm
     repoid: ubi-9-for-x86_64-appstream-source-rpms
-    size: 1412681
-    checksum: sha256:6975494e57e240bc6bb5829bd6decfe4c5b4d9485351d6d3f7c71c9534ac8206
+    size: 1417892
+    checksum: sha256:d6d3682e620f9acd407b1204a863349e26a1d29c1f7219fc985e0b1f2d208f1a
     name: criu
-    evr: 3.19-6.el9
+    evr: 3.19-7.el9_9
   - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/x86_64/appstream/source/SRPMS/Packages/c/crun-1.29.1-1.el9.src.rpm
     repoid: ubi-9-for-x86_64-appstream-source-rpms
     size: 905194
