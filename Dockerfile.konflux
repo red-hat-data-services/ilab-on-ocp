@@ -1,4 +1,4 @@
-FROM registry.access.redhat.com/ubi9/python-312:1@sha256:f6bfdb78d6c235b35071ce01bbbc8ee88137942ad4f6283c237b732c16c91f83
+FROM registry.access.redhat.com/ubi9/python-312:1@sha256:808aa8b97c56ff055beafc58f3bb37557ec422f97dcb78740434c04586d829a7
 
 ARG SOURCE_CODE=.
 
